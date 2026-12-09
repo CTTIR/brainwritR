@@ -2,12 +2,12 @@ Package: brainwritR
 Title: Resilient Classroom Brainwriting with 'shiny'
 Version: 0.7.0
 Authors@R: c(
-    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
-      comment = c(affiliation = "Ulm University")),
     person("Philipp", "Hube", role = "aut"),
     person("Gerhard", "Achatz", role = "aut"),
     person("Axel", "Franke", role = "aut"),
-    person("Maximilian", "Kelsch", role = "aut")
+    person("Maximilian", "Kelsch", role = "aut"),
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University"))
   )
 Description: Run a self-hosted classroom adaptation of 6-3-5 brainwriting.
     Rotating topics, persistent drafts, participant reconnection, and a

@@ -3,9 +3,6 @@ message: If you use this software, please cite it as below.
 type: software
 title: 'brainwritR: Resilient Classroom Brainwriting with ''shiny'''
 authors:
-- family-names: 'Heller'
-  given-names: 'R.'
-  affiliation: "Ulm University"
 - family-names: Hube
   given-names: Philipp
 - family-names: Achatz
@@ -14,6 +11,9 @@ authors:
   given-names: Axel
 - family-names: Kelsch
   given-names: Maximilian
+- family-names: 'Heller'
+  given-names: 'R.'
+  affiliation: "Ulm University"
 version: 0.7.0
 doi: 10.5281/zenodo.24426386
 repository-code: https://github.com/CTTIR/brainwritR
