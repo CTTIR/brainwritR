@@ -30,17 +30,6 @@ Authors:
   \item Matthias Ring
   \item Axel Franke
   \item Maximilian Kelsch
-}}
-\author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
-
-Authors:
-\itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
-  \item Philipp Hube
-  \item Gerhard Achatz
-  \item Axel Franke
-  \item Maximilian Kelsch
 }
 
 }
