@@ -5,6 +5,7 @@ Authors@R: c(
     person("Philipp", "Hube", role = "aut"),
     person("Gerhard", "Achatz", role = "aut"),
     person("Eyleen", "Kahl", role = "aut"),
+    person("Julius", "Seller", role = "aut"),
     person("Matthias", "Ring", role = "aut"),
     person("Axel", "Franke", role = "aut"),
     person("Maximilian", "Kelsch", role = "aut"),
