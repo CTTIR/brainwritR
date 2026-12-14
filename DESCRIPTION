@@ -4,6 +4,8 @@ Version: 0.7.0
 Authors@R: c(
     person("Philipp", "Hube", role = "aut"),
     person("Gerhard", "Achatz", role = "aut"),
+    person("Eyleen", "Kahl", role = "aut"),
+    person("Matthias", "Ring", role = "aut"),
     person("Axel", "Franke", role = "aut"),
     person("Maximilian", "Kelsch", role = "aut"),
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
