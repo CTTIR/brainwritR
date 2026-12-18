@@ -38,9 +38,10 @@ library(brainwritR)
 
 ## Plan the activity
 
-Set **Anzahl der Fragen** separately for each topic in setup. Every selected question
-needs text. The result and plenum views repeat the original question above its answers;
-the analysis tab also lists the questions. Existing two-question sessions remain readable.
+Set **Anzahl der Fragen** separately for each topic in setup. Text is required
+for each selected question. In the result and plenum views, the original
+question appears above the corresponding answers. The questions are also
+listed in the analysis tab. Existing two-question sessions remain readable.
 
 
 brainwritR implements a classroom adaptation of the 6-3-5 method attributed to
@@ -126,12 +127,13 @@ The standard session keeps the bare address and is therefore never deleted or
 archived in place. **Reset** clears it after confirmation. **Archive** stores its
 finished results as a new archived session and then clears it for the next activity.
 
-The PIN is entered once per browser tab, and a login lasts 12 hours, also in tabs
-that stay open. The server keeps a login token in memory
-and the tab keeps it in session storage, so opening other sessions does not ask
-again; **Sign out** ends it and a server restart signs everyone out. Five wrong
-PINs pause new logins for 15 seconds, doubling up to five minutes. Use a long,
-private PIN, because it now protects deletion as well.
+The PIN is entered once per browser tab, and a login lasts 12 hours, also in
+tabs that stay open. The login token is held in memory on the server and in
+session storage in the browser tab. Opening further sessions therefore
+requires no additional login. **Sign out** ends the login, whereas a server
+restart signs out all users. Five wrong PINs pause new logins for 15 seconds,
+doubling up to five minutes. Use a long, private PIN, because it now protects
+deletion as well.
 
 ## Choose a device mode
 
@@ -177,11 +179,12 @@ button to arm the timer. Finishing saves all configured answers and hands over t
 person; skipping a handover creates no entries. Turn order follows roster arrival
 order. A pass visits everyone once, then the topic rotation advances.
 
-Virtual groups use the same balanced assignment as individual mode. If there are
-fewer people than topics, an empty starting group receives one empty sheet so
-that the shared modulo mapping remains valid. Other sheet counts remain frozen.
-The estimated working duration is `passes * people * turn_secs`; it excludes
-handovers and pauses. The default turn is 90 seconds.
+Virtual groups use the same balanced assignment as individual mode. If the
+number of participants is smaller than the number of topics, each empty
+starting group receives one empty sheet to preserve the shared modulo mapping.
+Other sheet counts remain frozen. The estimated working duration is
+`passes * people * turn_secs`; it excludes handovers and pauses. The default
+turn is 90 seconds.
 
 Keep a PIN-authenticated moderator tab open on the same computer to add 30 seconds,
 skip a person, end the rest of a pass, append a latecomer or finish early while
@@ -316,11 +319,12 @@ at most 40 frequent terms. The wordcloud uses at most 60 terms. A topic selector
 filters both. Empty or insufficient text produces a placeholder.
 
 Text processing splits at Unicode nonletters, lowercases using German locale,
-retains words with at least three letters and removes German Snowball stopwords.
-Topic-title and question vocabulary are also excluded by default; the app can
-disable this filter. There is no stemming or semantic model. Interface language
-selection does not change this German-language text-analysis method; interpret
-English or French contributions accordingly.
+retains words with at least three letters and removes German Snowball
+stopwords. Topic-title and question vocabulary are also excluded by default;
+the app can disable this filter. There is no stemming or semantic model. The
+German-language method of text analysis is independent of the interface
+language. This distinction should be considered when interpreting
+contributions in English or French.
 
 Term counts retain repeated words, while network edges count the entries that
 contain a pair once each. Lexical continuity is the Jaccard overlap between
@@ -393,12 +397,12 @@ after reset. One device can therefore take part in several sessions.
 Keep the same browser and origin. With browser storage disabled or cleared,
 automatic identity recovery is unavailable. There is no offline editing queue.
 
-Typing is debounced for 1200 milliseconds. Main answer fields are replaced only
-on genuine session, round or assignment transitions, not every poll or language
-change. A delayed save retains its original editing context. Keystrokes in the
-last 1–2 seconds of a round or turn can still lose the race with its boundary.
-Submit before expiry. The timer turns red below one minute and can briefly show
-zero until the next poll.
+Typing is debounced for 1200 milliseconds. Main answer fields are replaced
+only on genuine session, round or assignment transitions, not every poll or
+language change. A delayed save retains its original editing context.
+Keystrokes in the last 1–2 seconds of a round or turn can still lose the race
+with its boundary. Submit before expiry. When less than one minute remains,
+the timer turns red. It can briefly display zero until the next poll.
 
 Use exactly one R process per data folder, a writable local disk and a persistent
 database directory. Do not use replicas, ShinyProxy or horizontal scaling.
