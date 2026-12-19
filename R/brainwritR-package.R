@@ -2,6 +2,13 @@
 #'
 #' A single-process, SQLite-backed multilingual Shiny application for
 #' facilitated topic rotation. See [run_app()] and the classroom guide.
+#' @author
+#' Philipp Hube, Maximilian Kelsch, Eyleen Kahl, Julius Seller, Matthias Ring,
+#' Gerhard Achatz, Axel Franke, R. Heller.
+#'
+#' Maintainer: R. Heller \email{raban.heller@uni-ulm.de}
+#' (Ulm University; copyright holder).
+#'
 #' @importFrom DBI dbConnect dbDisconnect dbExecute dbGetQuery dbWithTransaction
 #' @importFrom RSQLite SQLite
 #' @importFrom graphics par plot

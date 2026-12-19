@@ -19,18 +19,9 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
+Philipp Hube, Maximilian Kelsch, Eyleen Kahl, Julius Seller, Matthias Ring,
+Gerhard Achatz, Axel Franke, R. Heller.
 
-Authors:
-\itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
-  \item Philipp Hube
-  \item Gerhard Achatz
-  \item Eyleen Kahl
-  \item Julius Seller
-  \item Matthias Ring
-  \item Axel Franke
-  \item Maximilian Kelsch
-}
-
+Maintainer: R. Heller \email{raban.heller@uni-ulm.de}
+(Ulm University; copyright holder).
 }
